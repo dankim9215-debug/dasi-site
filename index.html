@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dasi: Korean words that come back</title>
+<meta name="description" content="Learn everyday Korean words inside real sentences. Dasi brings each word back just before you would forget it.">
+<meta property="og:title" content="Dasi: Korean words that come back">
+<meta property="og:description" content="Everyday Korean words, back just before you would forget them.">
+<meta property="og:image" content="https://www.dasikorean.app/icon-512.png">
+<meta property="og:url" content="https://www.dasikorean.app/">
+<link rel="canonical" href="https://www.dasikorean.app/">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#17171c);--ink:light-dark(#191f28,#f2f4f6);--soft:light-dark(#4e5968,#b0b8c1);--line:light-dark(#dfe3e8,#3a3a44);--blue:light-dark(#1b64da,#90c2ff);--good:light-dark(#0b7d4f,#5fd6a1)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,'Apple SD Gothic Neo','Noto Sans KR',sans-serif;overflow-x:clip}
+header,section,footer{max-width:1120px;margin:auto;padding:0 max(20px,4vw)}
+header{display:flex;align-items:center;justify-content:space-between;height:76px}
+header b{display:flex;align-items:center;gap:8px;font-size:22px}
+header img{width:32px;height:32px}
+a{color:var(--blue)}
+h1,h2,p{margin:0}
+h1{font-size:clamp(40px,6.4vw,68px);line-height:1.08;letter-spacing:-.035em;text-wrap:balance}
+h2{font-size:clamp(28px,3.6vw,38px);line-height:1.2;letter-spacing:-.025em;text-wrap:balance}
+.soft{color:var(--soft)}
+.go{display:inline-block;padding:15px 30px;border-radius:99px;background:#1b64da;color:#fff;font-weight:700;text-decoration:none}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(36px,7vw,96px);align-items:center;padding-block:clamp(28px,5vw,64px) clamp(56px,8vw,104px)}
+.hero p{margin:22px 0 30px;font-size:19px;max-width:31ch}
+.hero small{display:block;margin-top:14px;font-size:15px}
+/* The try-it question looks like the app's own. */
+.try{border-block:2px solid var(--ink);padding:26px 0 24px;min-height:352px}
+.try h2{font-size:30px}
+.try .sentence{margin:14px 0 6px;font-size:27px;font-weight:600;line-height:1.7}
+#blank{display:inline-block;min-width:3.2em;border-bottom:3px solid #2272eb;text-align:center;line-height:1.35;color:var(--blue)}
+#blank.right{color:var(--good);border-color:currentColor}
+#tiles{display:flex;gap:10px;margin-top:20px}
+#tiles button{flex:1;height:60px;border:1.5px solid var(--line);border-radius:10px;background:none;color:inherit;font-family:inherit;font-size:24px;font-weight:600;cursor:pointer}
+#tiles button:disabled{opacity:.3}
+button:focus-visible,a:focus-visible{outline:3px solid #2272eb;outline-offset:3px}
+#say{margin-top:18px;min-height:3.2em}
+.link{border:0;padding:8px 0;background:none;color:var(--blue);font-family:inherit;font-size:16px;font-weight:600;cursor:pointer}
+.back,.what{border-top:1px solid var(--line);padding-block:clamp(48px,7vw,88px)}
+.back>p{margin-top:14px;max-width:56ch}
+ol{list-style:none;margin:36px 0 0;padding:0}
+li{display:grid;grid-template-columns:9.5em 1fr;align-items:center;gap:16px;padding:9px 0}
+li b{font-size:19px}
+li i{display:block;height:22px;border-radius:0 11px 11px 0;background:#2272eb;min-width:4px}
+.back .note{margin-top:22px;font-size:15px}
+.what{display:grid;grid-template-columns:1fr 1.5fr;gap:clamp(28px,6vw,80px)}
+dl{margin:0}
+dl div{padding:20px 0;border-bottom:1px solid var(--line)}
+dl div:first-child{padding-top:4px}dl div:last-child{border:0}
+dt{font-weight:700;font-size:20px}
+dd{margin:4px 0 0;color:var(--soft)}
+.end{border-top:1px solid var(--line);padding-block:clamp(48px,7vw,80px);display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
+footer{border-top:1px solid var(--line);padding-block:26px 40px;display:flex;flex-wrap:wrap;gap:8px 24px;font-size:15px}
+@media(max-width:760px){.hero,.what{grid-template-columns:minmax(0,1fr)}.hero p{max-width:none}li{grid-template-columns:7.6em 1fr}}
+</style>
+</head>
+<body>
+<header><b><img src="favicon.svg" alt="">Dasi</b><a href="https://dasikorean.app/">Open the app</a></header>
+
+<section class="hero">
+  <div>
+    <h1>Korean words that come back</h1>
+    <p class="soft">Learn everyday words inside real sentences. Each one returns just before you would forget it.</p>
+    <a class="go" href="https://dasikorean.app/">Start learning</a>
+    <small class="soft">Free while we test. No account needed.</small>
+  </div>
+  <div class="try">
+    <h2>school</h2>
+    <p class="sentence" lang="ko">저는 매일 <span id="blank" role="status" aria-label="Your answer: empty"></span>에 가요.</p>
+    <p class="soft">I go to school every day.</p>
+    <div id="tiles" lang="ko"></div>
+    <p id="say" role="status">Tap the letters to build the word.</p>
+    <button class="link" id="again" hidden>Try it again</button>
+  </div>
+</section>
+
+<section class="back">
+  <h2>Know it, and it waits longer</h2>
+  <p class="soft"><span lang="ko">다시</span> (dasi) means “again”. When you remember a word, the wait before you see it again grows. When you miss it, it is back in minutes.</p>
+  <ol id="gaps"></ol>
+  <p class="soft note">Waits for a word you get right each time, drawn to scale. Your own depend on your answers.</p>
+</section>
+
+<section class="what">
+  <h2>Made for what is hard about Korean</h2>
+  <dl>
+    <div><dt>450 everyday words in 30 themes</dt><dd>Pick the themes you want, several at once. Every word comes in a sentence you can listen to.</dd></div>
+    <div><dt>Letter tiles, then typing</dt><dd>No Korean keyboard to begin with. Build words from tiles first and type them once you know them.</dd></div>
+    <div><dt>Particles: <span lang="ko">은/는, 이/가, 을/를</span></dt><dd>Short quizzes, as many questions as you like. The pairs you miss come up more often.</dd></div>
+    <div><dt>Verb endings: <span lang="ko">아요/어요</span></dt><dd>See why <span lang="ko">가다</span> becomes <span lang="ko">가요</span> and <span lang="ko">마시다</span> becomes <span lang="ko">마셔요</span>.</dd></div>
+  </dl>
+</section>
+
+<section class="end">
+  <h2>Your first words take a few minutes</h2>
+  <a class="go" href="https://dasikorean.app/">Start learning</a>
+</section>
+
+<footer class="soft"><span>© 2026 Dasi</span><a href="https://dasikorean.app/privacy">Privacy</a><a href="https://dasikorean.app/terms">Terms</a><a href="mailto:hello@dasikorean.app">hello@dasikorean.app</a></footer>
+
+<script>
+{
+  // Waits from the app's own scheduler (FSRS, 90% recall) for a word answered right every time.
+  const gaps = [['2 days', 2], ['11 days', 11], ['6 weeks', 46], ['5 months', 163]]
+  document.getElementById('gaps').innerHTML = gaps.map(([name, days]) => `<li><b>${name}</b><i style="width:${days / 1.63}%"></i></li>`).join('')
+
+  const el = (id) => document.getElementById(id)
+  const letters = ['생', '교', '물', '학']
+  let word = ''
+  const draw = () => {
+    el('blank').textContent = word
+    el('blank').ariaLabel = `Your answer: ${word || 'empty'}`
+    el('blank').className = word === '학교' ? 'right' : ''
+    el('again').hidden = !word
+    el('say').textContent = word === '학교' ? 'Correct. Get it right again and it comes back in 2 days, then 11.' : word.length === 2 ? 'Not quite. In the app this word would be back in a moment.' : 'Tap the letters to build the word.'
+    for (const b of el('tiles').children) b.disabled = word.includes(b.textContent) || word.length === 2
+  }
+  el('tiles').innerHTML = letters.map((l) => `<button type="button">${l}</button>`).join('')
+  el('tiles').onclick = (e) => { if (e.target.tagName === 'BUTTON') { word += e.target.textContent; draw() } }
+  el('again').onclick = () => { word = ''; draw(); el('tiles').firstChild.focus() }
+}
+</script>
+</body>
+</html>
